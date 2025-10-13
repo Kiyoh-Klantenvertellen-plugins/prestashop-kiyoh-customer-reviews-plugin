@@ -22,10 +22,10 @@ Find **Kiyoh Customer Reviews** and click **Install**.
 ## Configuration
 Navigate to **Modules > Module Manager > Kiyoh Customer Reviews > Configure** to set:
 
-- Server (e.g. kiyoh.com or klantenvertellen.nl)  
-- API Token and Location ID from your Kiyoh/Klantenvertellen account  
+- Server (e.g. kiyoh.com or klantenvertellen.nl)(based on your dashboard) 
+- API Token and Location ID from your Kiyoh/Klantenvertellen account(you find these in your dashboard invites --> Extra options)
 - Invitation Delay (days after delivery to send invites)  
-- Language for invitations  
+- Language for invitations(for example: nl or en)
 - Enable/disable the storefront widget  
 
 ---
